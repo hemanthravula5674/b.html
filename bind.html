@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday My Love!</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(to right, #ffafbd, #ffc3a0);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        overflow: hidden;
+        text-align: center;
+        color: #fff;
+    }
+    h1 {
+        font-size: 3em;
+        margin-bottom: 20px;
+        text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+        animation: float 3s ease-in-out infinite;
+    }
+    p {
+        font-size: 1.5em;
+        margin-bottom: 30px;
+        animation: float 4s ease-in-out infinite;
+    }
+    @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-15px); }
+    }
+    .confetti {
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        background-color: #fff;
+        top: -10px;
+        animation: drop 5s linear infinite;
+        opacity: 0.7;
+    }
+    @keyframes drop {
+        0% { transform: translateY(0) rotate(0deg); }
+        100% { transform: translateY(100vh) rotate(360deg); }
+    }
+    button {
+        padding: 10px 20px;
+        font-size: 1em;
+        border: none;
+        border-radius: 25px;
+        cursor: pointer;
+        background: #fff;
+        color: #ff6b6b;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        transition: 0.3s;
+    }
+    button:hover {
+        transform: scale(1.1);
+        box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    }
+</style>
+</head>
+<body>
+    <div>
+        <h1>Happy Birthday ❤️</h1>
+        <p>To the most amazing person in my life, [HimaBindu]!</p>
+        <button onclick="showLove()">Click for a Surprise 🎁</button>
+    </div>
+
+<script>
+    // Confetti generator
+    for(let i=0; i<100; i++){
+        let confetti = document.createElement('div');
+        confetti.classList.add('confetti');
+        confetti.style.left = Math.random() * window.innerWidth + 'px';
+        confetti.style.backgroundColor = `hsl(${Math.random()*360}, 70%, 80%)`;
+        confetti.style.animationDuration = (2 + Math.random()*3) + 's';
+        document.body.appendChild(confetti);
+    }
+
+    function showLove() {
+        alert("💖 I love you more than words can express! 💖");
+    }
+</script>
+</body>
+</html>
+
+
